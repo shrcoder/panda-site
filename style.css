@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+    /* font-family: "Inter",sans-serif;  */
+
+}
+
+/* common class / typography   */
+.container {
+    width: 78%;
+    margin: 0 auto;
+}
+
+.heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1F1F1F;
+    margin-bottom: 20px;
+}
+
+.category {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex: 1;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.category h2 {
+    font-size: 36px;
+    color: white;
+    font-weight: 500px;
+}
+
+.shoe-box {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: stretch;
+
+}
+
+.shoe-card {
+    border: 2px solid #929292;
+    border-radius: 20px;
+    padding: 24px;
+    max-width: 320px;
+    text-align: center;
+}
+
+.shoe-card img {
+    width: 100%;
+    max-width: 700px;
+    justify-content: space-between;
+
+}
+
+.shoe-card * {
+    margin-bottom: 10px;
+}
+
+.shoe-card h3 {
+    font-size: 20px;
+}
+
+.shoe-card p {
+    color: #4E4E4E;
+    line-height: 26px;
+    font-size: 12px;
+    font-family: "Inter", sans-serif;
+}
+
+.shoe-card h4 {
+    font-size: 20px;
+    color: #000000;
+    font-weight: 600px;
+
+}
+
+.shoe-card button {
+    background-color: black;
+    color: white;
+    padding: 8px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+}
+
+.bag-box {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.bag-card {
+    border: 2px solid #929292;
+    border-radius: 20px;
+    padding: 24px 24px;
+    max-width: 360px;
+    text-align: center;
+}
+
+.bag-card * {
+    margin-bottom: 10px;
+}
+
+.bag-card img {
+    width: 100%;
+}
+
+.bag-card h3 {
+    font-size: 24px;
+    font-weight: 600px;
+}
+
+.bag-card p {
+    color: #4E4E4E;
+    line-height: 26px;
+}
+
+.bag-card h4 {
+    font-size: 24px;
+    font-weight: 500px;
+}
+
+.bag-card button {
+    background-color: black;
+    color: white;
+    padding: 5px 24px;
+    boder: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+}
+
+
+#nev,
+#hero,
+#newsletter {
+    margin-bottom: 60px;
+}
+
+#nev-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+
+}
+
+#nev-container .logo img {
+    width: 100%;
+    max-width: 148px;
+}
+
+#nev-container .menu img {
+    width: 100%;
+    max-width: 48px;
+
+}
+
+#hero-container {
+    background-color: #FEEAE9;
+    display: flex;
+    padding: 40px;
+    border-radius: 24px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-content {
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 44px;
+}
+
+.hero-content p {
+    color: white;
+    line-height: 26px;
+}
+
+.hero-content h2 {
+    color: #FF136F;
+    font-weight: medium;
+    font-size: 41px;
+}
+
+.hero-content button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    background-image: linear-gradient(to bottom, #FF589B, #FF136F);
+    color: white;
+    cursor: pointer;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 400px;
+
+}
+
+#category,
+#shoe,
+#bag {
+    margin-bottom: 100px;
+}
+
+.category-box {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+
+
+}
+
+#news-container {
+    background-color: #FFF2F1;
+    padding: 140px;
+    text-align: center;
+}
+
+#news-container h1 {
+    color: #1F1F1F;
+    font-weight: 600px;
+    font-size: 30px;
+}
+
+#news-container p {
+    color: #707070;
+    font-weight: 200px;
+}
+
+#news-container form {
+    margin-top: 20px;
+    display: flex;
+}
+
+#news-container form input[type=text] {
+    width: 100%;
+    padding: 8px;
+    border: none;
+}
+
+#news-container form button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+    background-image: linear-gradient(to bottom, #FF589B, #FF136F);
+    color: white;
+    cursor: pointer;
+}
