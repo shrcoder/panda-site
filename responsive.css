@@ -1,0 +1,128 @@
+@media screen and (max-width:1200px) {
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .category {
+        flex-wrap: wrap;
+        flex-direction: column-reverse;
+    }
+}
+
+@media screen and (max-width:992px) {
+    .hero-img {
+        width: 98%;
+        max-width: 350px;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    #hero-container {
+        display: flex;
+        flex-direction: wrap;
+        flex-direction: column;
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+
+    .category-box {
+        flex-wrap: wrap;
+    }
+
+    .shoe-box,
+    .bag-box {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .bag-box {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+}
+
+
+@media screen and (max-width:768px) {
+    #hero-container {
+        flex-direction: column;
+        text-align: center;
+        flex-direction: column-reverse;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .shoe-box {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bag-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #news-container {
+        padding: 80px
+    }
+}
+
+@media screen and (max-width:640px) {
+    .container {
+        width: 98%;
+    }
+
+    #hero-container {
+        padding: 10px;
+    }
+
+    #hero-container img {
+        max-width: 290px;
+
+    }
+
+    .category {
+        flex-direction: column-reverse;
+
+    }
+
+    #news-container form {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    #news-container form button {
+        border-radius: 6px;
+    }
+
+    #news-container {
+        padding: 10%;
+    }
+
+    .shoe-box {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .shoe-card {
+        max-width: 100%;
+    }
+
+    .bag-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bag-card {
+        max-width: 100%;
+
+    }
+}
